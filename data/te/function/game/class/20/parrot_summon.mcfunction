@@ -1,0 +1,22 @@
+scoreboard players set @s passive_ct 400
+tag @e remove new
+scoreboard players set #parrot_summon temporary 0
+
+$execute if score #parrot_summon temporary matches 0 store success score #parrot_summon temporary unless entity @e[tag=1a,tag=parrot,scores={pet_owner_uid=$(uid)}] run summon item_display ~ ~ ~ {Tags:[killat0,new,parrot,"1a"],billboard:"center",item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{"properties":[{"name":"textures","value":"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDdhMTU4ZTk1M2U2ZmFkMDk1ZDhiOTNjYzQ5NWViYjYyMzU0N2ViNTIzZjFiMmM1NjJlYmNmZDE2NzE1MmQxMiJ9fX0="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1f,1f,1f]}}
+$execute if score #parrot_summon temporary matches 0 store success score #parrot_summon temporary unless entity @e[tag=2a,tag=parrot,scores={pet_owner_uid=$(uid)}] run summon item_display ~ ~ ~ {Tags:[killat0,new,parrot,"2a"],billboard:"center",item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{"properties":[{"name":"textures","value":"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmMwMDYwZThiNTY4MDY0MzFiYTM3Mjc5ZmU5ZWVjNzQ1Zjc2YmQ5NmE5NDE4ZGRiNTc1NjY5OGI1NDY4ZjM4NCJ9fX0="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1f,1f,1f]}}
+$execute if score #parrot_summon temporary matches 0 store success score #parrot_summon temporary unless entity @e[tag=3a,tag=parrot,scores={pet_owner_uid=$(uid)}] run summon item_display ~ ~ ~ {Tags:[killat0,new,parrot,"3a"],billboard:"center",item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{"properties":[{"name":"textures","value":"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I2MjMyNTRmMjkzNDk0MzNiOGFmNGI0MWVhZmVmNzgxM2NhNTI5ZDYzNjBjM2FhMGJiNDdjZjlhZmUwZGZjYSJ9fX0="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1f,1f,1f]}}
+$execute if score #parrot_summon temporary matches 0 store success score #parrot_summon temporary unless entity @e[tag=4a,tag=parrot,scores={pet_owner_uid=$(uid)}] run summon item_display ~ ~ ~ {Tags:[killat0,new,parrot,"4a"],billboard:"center",item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{"properties":[{"name":"textures","value":"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjkxYjk0ZmJhOWJkNDJkNzExNTExMDRiMzZmNDZjZmU1NDI1ZGIzMjRjY2ZjYTE0NzhkYjJkMzFjODNjNTNhNCJ9fX0="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1f,1f,1f]}}
+$execute if score #parrot_summon temporary matches 0 store success score #parrot_summon temporary unless entity @e[tag=5a,tag=parrot,scores={pet_owner_uid=$(uid)}] run summon item_display ~ ~ ~ {Tags:[killat0,new,parrot,"5a"],billboard:"center",item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{"properties":[{"name":"textures","value":"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmM2NDcxZjIzNTQ3YjJkYmRmNjAzNDdlYTEyOGY4ZWIyYmFhNmE3OWIwNDAxNzI0ZjIzYmQ0ZTI1NjRhMmI2MSJ9fX0="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1f,1f,1f]}}
+$execute if score #parrot_summon temporary matches 0 store success score #parrot_summon temporary unless entity @e[tag=6a,tag=parrot,scores={pet_owner_uid=$(uid)}] run summon item_display ~ ~ ~ {Tags:[killat0,new,parrot,"6a"],billboard:"center",item:{id:"minecraft:player_head",count:1,components:{"minecraft:profile":{"properties":[{"name":"textures","value":"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTk5ZGIxODRhZTZhZGFhNDhlMThjYjE1ODI3MjdkYjAwZjA4MmUwMDIwZTYwZjU1OWVlMDVjZjE5NTU3Njg4YiJ9fX0="}]}}},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1f,1f,1f]}}
+
+execute if entity @s[team=green] run tag @n[tag=new] add team-green 
+execute if entity @s[team=yellow] run tag @n[tag=new] add team-yellow 
+execute if entity @s[team=blue] run tag @n[tag=new] add team-blue 
+execute if entity @s[team=red] run tag @n[tag=new] add team-red 
+
+
+scoreboard players operation @e[tag=new] pet_owner_uid = @s uid
+scoreboard players set @e[tag=new] portalcooldown 2
+
+
+tag @e remove new

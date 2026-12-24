@@ -1,0 +1,13 @@
+{
+  "function": "minecraft:set_attributes",
+  "modifiers": [
+    {
+      "attribute": "minecraft:attack_damage",
+      "id": "weapon",
+      "amount": 2,
+      "operation": "add_value",
+      "slot": "mainhand"
+    }
+  ],
+  "replace": false
+}

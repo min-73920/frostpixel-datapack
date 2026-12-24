@@ -1,0 +1,57 @@
+{
+  "description": {
+    "translate": "enchantment.minecraft.sharpness"
+  },
+    "exclusive_set": [
+    "minecraft:bane_of_arthropods",
+    "minecraft:smite"
+  ],
+  "supported_items": [
+    "minecraft:diamond_sword",
+    "minecraft:golden_sword",
+    "minecraft:netherite_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:wooden_sword",
+    "minecraft:diamond_axe",
+    "minecraft:golden_axe",
+    "minecraft:netherite_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:wooden_axe",
+    "minecraft:mace",
+    "minecraft:trident",
+    "minecraft:copper_sword",
+    "minecraft:copper_axe"
+  ],
+  "weight": 10,
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 5,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:damage": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 0.5,
+            "per_level_above_first": 0.5
+          }
+        },
+        "enchanted": "attacker",
+        "affected": "victim"
+      }
+    ]
+  }
+}

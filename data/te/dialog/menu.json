@@ -1,0 +1,111 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "メニュー",
+  "external_title": "メニュー",
+  "inputs": [],
+  "exit_action": {
+    "label": "やめる"
+  },
+  "actions": [
+    {
+      "label": {
+        "text": "ゲーム開始",
+        "color": "green"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/start"
+      }
+    },
+    {
+      "label": {
+        "text": "ゲーム開始 (ボーダー)",
+        "color": "dark_green"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/start_wb"
+      }
+    },
+    {
+      "label": {
+        "text": "マップリセット ⚠",
+        "color": "red"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/clone"
+      }
+    },
+    {
+      "label": {
+        "text": "即時回復",
+        "color": "aqua"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/heal"
+      }
+    },
+    {
+      "label": {
+        "text": "アイテム削除",
+        "color": "dark_red"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/item_clear"
+      }
+    },
+    {
+      "label": {
+        "text": "ロビーに移動",
+        "color": "blue"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/lobby"
+      }
+    },
+    {
+      "label": {
+        "text": "ランダムチーム (最大2チーム)",
+        "color": "yellow"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/team_random {max_team:2}"
+      }
+    },
+    {
+      "label": {
+        "text": "ランダムチーム (最大3チーム)",
+        "color": "#ffbb00"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/team_random {max_team:3}"
+      }
+    },
+    {
+      "label": {
+        "text": "ランダムチーム (最大4チーム)",
+        "color": "#ff7003"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/team_random {max_team:4}"
+      }
+    },
+    {
+      "label": {
+        "text": "ルール",
+        "color": "light_purple"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function te:map/rule"
+      }
+    }
+  ]
+}

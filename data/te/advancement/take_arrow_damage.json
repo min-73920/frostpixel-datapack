@@ -1,0 +1,28 @@
+{
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:entity_hurt_player",
+        "conditions": {
+          "player": [
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type": "minecraft:player"
+              }
+            }
+          ],
+          "damage": {
+            "source_entity": {
+              "type": "minecraft:armor_stand",
+              "nbt": "{Tags:[arrow_owner]}"
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "te:game/arrow/take"
+    }
+  }
+  

@@ -1,0 +1,1 @@
+$title @s actionbar [{"bold":true,"text":"REND","color":"gold"},{"text":" ","color":"aqua"},$(skill_ct),{"bold":true,"text":" GRAPPLING HOOK","color":"gold"},{"text":" ","color":"aqua"},$(passive_ct),{"text":" ","color":"aqua"},$(compass)]

@@ -1,0 +1,1 @@
+execute at @s run particle flame ~ ~ ~ 0 0 0 0 2 normal

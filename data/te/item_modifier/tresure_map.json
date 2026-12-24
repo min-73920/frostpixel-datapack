@@ -1,0 +1,5 @@
+{
+  "function": "minecraft:set_custom_data",
+  "tag": "{treasure_map:1b}",
+  "conditions": []
+}

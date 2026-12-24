@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "weapon": {
+      "trigger": "using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:compass"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "te:compass/rc"
+  }
+}

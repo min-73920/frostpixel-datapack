@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "weapon": {
+      "trigger": "using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:golden_sword"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "te:game/class/rc"
+  }
+}

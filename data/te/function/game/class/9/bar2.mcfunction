@@ -1,0 +1,1 @@
+$title @s actionbar [{"text":"SCORCHING BREATH","color":"red","bold":true,"italic":false},{"text":" ","color":"aqua"},$(skill_ct),{"text":" ","color":"aqua"},{"text":"HELLFIRE","color":"red","bold":true,"italic":false},{"text":" ","color":"aqua"},$(passive_count),{"text":" ","color":"aqua"},{"text":"30 GOLD","color":"gold"},{"text":" ","color":"aqua"},$(compass)]

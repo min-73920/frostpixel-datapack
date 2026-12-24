@@ -1,0 +1,60 @@
+{
+  "description": {
+    "text": "防具交換"
+  },
+  "supported_items": [
+    "minecraft:bow",
+    "minecraft:crossbow",
+    "minecraft:diamond_sword",
+    "minecraft:golden_sword",
+    "minecraft:netherite_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:wooden_sword",
+    "minecraft:diamond_axe",
+    "minecraft:golden_axe",
+    "minecraft:netherite_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:wooden_axe",
+    "minecraft:mace",
+    "minecraft:trident",
+    "minecraft:copper_sword",
+    "minecraft:copper_axe"
+    ],
+  "weight": 3,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+    "slots": [
+      "hand"
+    ],
+      "effects": {
+    "minecraft:post_attack": [
+            {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "te:enchant/armor_trade/ct_check"
+        },
+        "enchanted": "attacker",
+        "affected": "attacker"
+      },
+    
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "te:enchant/armor_trade/ct_check_enemy"
+        },
+        "enchanted": "attacker",
+        "affected": "victim"
+      }
+    ]
+  }
+}

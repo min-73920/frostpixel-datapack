@@ -1,0 +1,1 @@
+$title @s actionbar [{"text":"HEROISM","color":"green","bold":true,"italic":false},{"text":" ","color":"aqua"},$(passive_count),{"text":" ","color":"aqua"},{"text":"WOLF PACK","color":"green"},{"text":" ","color":"aqua"},$(passive2_count),{"text":" ","color":"aqua"},$(compass)]

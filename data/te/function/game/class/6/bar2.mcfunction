@@ -1,0 +1,1 @@
+$title @s actionbar [{"text":"VENOM STRIKE","color":"dark_purple","bold":true,"italic":false},{"text":" ","color":"aqua"},$(passive_count),{"text":" ","color":"aqua"},{"text":"SKITTER","color":"dark_purple"},{"text":" ","color":"aqua"},$(passive2_ct),{"text":" ","color":"aqua"},$(compass)]

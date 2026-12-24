@@ -1,0 +1,1 @@
+$title @s actionbar [{"text":"SHADOW STEP","color":"dark_red","bold":true,"italic":false},{"text":" ","color":"aqua"},$(passive_ct),{"text":" ","color":"aqua"},{"text":"MASTER ALCHEMIST","color":"dark_red"},{"text":" ","color":"aqua"},$(passive2_ct),{"text":" ARROW CATCH","color":"dark_red"},{"text":" ","color":"aqua"},$(gathering_ct),{"text":" ","color":"aqua"},$(compass)]

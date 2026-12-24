@@ -1,0 +1,13 @@
+{
+  "function": "minecraft:set_attributes",
+  "modifiers": [
+    {
+      "attribute": "minecraft:entity_interaction_range",
+      "id": "te:",
+      "amount": 0.5,
+      "operation": "add_value",
+      "slot": "mainhand"
+    }
+  ],
+  "replace": false
+}

@@ -1,0 +1,484 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "text": "Goat",
+    "color": "white",
+    "italic": false
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_leggings",
+        "count": 1
+      }
+    },
+{
+  "type": "minecraft:item",
+  "item": {
+    "id": "minecraft:netherite_boots",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "minecraft:feather_falling": 2,
+        "binding_curse": 1
+      },
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:armor",
+          "amount": 3,
+          "operation": "add_value",
+          "slot": "feet",
+          "id": "custom_armor_bonus"
+        },
+        {
+          "type": "minecraft:armor_toughness",
+          "amount": 2,
+          "operation": "add_value",
+          "slot": "feet",
+          "id": "custom_toughness_bonus"
+        },
+        {
+          "type": "minecraft:attack_damage",
+          "amount": -0.5,
+          "operation": "add_value",
+          "slot": "feet",
+          "id": "attack_damage"
+        }
+      ]
+    }
+  }
+},
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:arrow",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": {
+            "text": "Arrow ×128",
+            "color": "white",
+            "italic": false
+          }
+        }
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:potion",
+        "count": 1,
+        "components": {
+          "minecraft:potion_contents": {
+            "custom_color": 2150910
+          },
+          "minecraft:custom_name": {
+            "text": "Speed II (00:15) ×2",
+            "color": "#6fe7ff",
+            "italic": false
+          }
+        }
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:potion",
+        "count": 1,
+        "components": {
+          "minecraft:potion_contents": {
+            "custom_color": 16715535
+          },
+          "minecraft:custom_name": {
+            "text": "Instant Health (8❤) ×2",
+            "color": "#ff6f6f",
+            "italic": false
+          }
+        }
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": {
+          "id": "minecraft:potion",
+          "count": 1,
+          "components": {
+            "minecraft:custom_name": {
+              "text": "Goat Milk (Regeneration I 00:10) ×5",
+              "color": "#ffffff",
+              "italic": false
+            },
+            "minecraft:potion_contents": {
+              "custom_color": 14671839
+            },
+            "minecraft:pot_decorations": []
+          }
+      }
+    },
+
+    {
+  "type": "minecraft:plain_message",
+  "contents": [
+
+    {
+      "text": "\n■ Skill: Ramming",
+      "color": "white"
+    },
+
+    {
+      "text": "\n[Tier I - 30 Energy消費]\n",
+      "color": "#6fdcff"
+    },
+    {
+      "text": "前方の敵に ",
+      "color": "#ffffff"
+    },
+    {
+      "text": "2.5",
+      "color": "#ff6f6f"
+    },
+    {
+      "text": "ダメージを与える。",
+      "color": "white"
+    },
+    {
+      "text": "\nEPH +6",
+      "color": "#7dff7d"
+    },
+    {
+      "text": ": 12秒間継続。",
+      "color": "white"
+    },
+    {
+      "text": "\n同じ",
+      "color": "white"
+    },
+        {
+      "text": "EPH増加効果",
+      "color": "green"
+    },
+        {
+      "text": "を重ねて付与した場合、全ての",
+      "color": "white"
+    },
+        {
+      "text": "EPH増加効果",
+      "color": "green"
+    },
+    {
+      "text": "を",
+      "color": "white"
+    },
+{
+      "text": "削除",
+      "color": "red"
+    },
+
+    {
+      "text": "する。",
+      "color": "white"
+    },
+    {
+      "text": "\n",
+      "color": "#ffffff"
+    },
+
+    {
+      "text": "\n[Tier II - 48 Energy消費]\n",
+      "color": "#00bfff"
+    },
+    {
+      "text": "前方の敵に ",
+      "color": "#ffffff"
+    },
+    {
+      "text": "5.0",
+      "color": "#ff6f6f"
+    },
+    {
+      "text": "ダメージを与える。",
+      "color": "white"
+    },
+    {
+      "text": "\nEPH +12",
+      "color": "#7dff7d"
+    },
+    {
+      "text": ": 6秒間継続。",
+      "color": "white"
+    },
+    {
+      "text": "\n同じ",
+      "color": "white"
+    },
+        {
+      "text": "EPH増加効果",
+      "color": "green"
+    },
+        {
+      "text": "を重ねて付与した場合、全ての",
+      "color": "white"
+    },
+        {
+      "text": "EPH増加効果",
+      "color": "green"
+    },
+    {
+      "text": "を",
+      "color": "white"
+    },
+{
+      "text": "削除",
+      "color": "red"
+    },
+
+    {
+      "text": "する。\n",
+      "color": "white"
+    },
+
+    {
+      "text": "\n[Tier III - 72 Energy消費]\n",
+      "color": "#008cff"
+    },
+    {
+      "text": "前方の敵に ",
+      "color": "#ffffff"
+    },
+    {
+      "text": "8.0",
+      "color": "#ff6f6f"
+    },
+    {
+      "text": "ダメージを与える。",
+      "color": "white"
+    },
+    {
+      "text": "\n",
+      "color": "#ffffff"
+    },
+
+    {
+      "text": "\nスキル使用時、現在の ",
+      "color": "gray"
+    },
+    {
+      "text": "エネルギー量",
+      "color": "white"
+    },
+    {
+      "text": " に応じて ",
+      "color": "gray"
+    },
+    {
+      "text": "必要コストが高いTier",
+      "color": "white"
+    },
+    {
+      "text": " から優先発動。\n",
+      "color": "gray"
+    },
+
+    {
+      "text": "\n",
+      "color": "gray"
+    },
+    {
+      "text": "EPH増加効果",
+      "color": "white"
+    },
+    {
+      "text": " は ",
+      "color": "gray"
+    },
+    {
+      "text": "個別管理",
+      "color": "white"
+    },
+    {
+      "text": "され、",
+      "color": "gray"
+    },
+    {
+      "text": "別種類は重複可能",
+      "color": "white"
+    },
+    {
+      "text": "。\n",
+      "color": "gray"
+    },
+
+    {
+      "text": "\n",
+      "color": "gray"
+    },
+    {
+      "text": "エネルギー",
+      "color": "white"
+    },
+    {
+      "text": " が ",
+      "color": "gray"
+    },
+    {
+      "text": "71以下 → 72超過",
+      "color": "white"
+    },
+    {
+      "text": " した時：\n",
+      "color": "gray"
+    },
+    {
+      "text": "現在のエネルギーを ",
+      "color": "gray"
+    },
+    {
+      "text": "72に固定",
+      "color": "white"
+    },
+    {
+      "text": " し ",
+      "color": "gray"
+    },
+    {
+      "text": "超過分を",
+      "color": "white"
+    },
+    {
+      "text": "削除",
+      "color": "red"
+    },
+    {
+      "text": "。\n",
+      "color": "gray"
+    },
+    {
+      "text": "発動中の ",
+      "color": "gray"
+    },
+    {
+      "text": "全EPH増加バフ",
+      "color": "white"
+    },
+    {
+      "text": " を\n",
+      "color": "gray"
+    },        
+{
+      "text": " 削除。\n",
+      "color": "red"
+    }, 
+
+
+        {
+          "text": "\n■ Passive: Broken Horn\n",
+          "color": "white"
+        },
+        {
+          "text": "35HP以上→34HP または 25HP以上→24HP\nに減少時発動可能。\n",
+          "color": "#ffffff"
+        },
+        {
+          "text": "5秒以内に弓左クリックで発動。\n",
+          "color": "#ffd84d"
+        },
+        {
+          "text": "3HP回復, 攻撃力+20%, \nSpeed I (5秒)\n",
+          "color": "#7dff7d"
+        },
+        {
+          "text": "クールダウン:",
+          "color": "gray"
+        },
+        {
+          "text": " 35秒\n",
+          "color": "green"
+        },
+        {
+          "text": "効果は重複し、効果のクールタイムは個別に管理される。\n",
+          "color": "#ffffff"
+        },
+
+        {
+          "text": "\n■ Passive2: Overcharge\n",
+          "color": "white"
+        },
+        {
+          "text": "Skill: Ramming 発動時、\n",
+          "color": "#ffffff"
+        },
+        {
+          "text": "余剰エネルギー1につき\nダメージ+1.5%\n",
+          "color": "#ffd84d"
+        },
+
+        {
+          "text": "\nMelee EPH:6 Bow EPH:6",
+          "color": "gray"
+        },
+
+        {
+          "text": "\n最大エネルギー: ",
+          "color": "gray"
+        },
+        {
+          "text": "90",
+          "color": "aqua"
+        }
+      ]
+    }
+  ],
+  "yes": {
+    "label": {
+      "text": "このクラスを選択",
+      "color": "green"
+    },
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "/function te:game/class/select {class:goat,id:21}"
+    }
+  },
+  "no": {
+    "label": {
+      "text": "戻る",
+      "color": "white"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "te:classes"
+    }
+  }
+}

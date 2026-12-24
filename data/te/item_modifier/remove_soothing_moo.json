@@ -1,0 +1,8 @@
+{
+  "function": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:soothing_moo": 0
+  },
+  "add": false,
+  "conditions": []
+}

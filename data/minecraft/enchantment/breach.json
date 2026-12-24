@@ -1,0 +1,52 @@
+{
+  "description": {
+    "translate": "enchantment.minecraft.breach"
+  },
+  "supported_items": [
+    "minecraft:bow",
+    "minecraft:crossbow",
+    "minecraft:diamond_sword",
+    "minecraft:golden_sword",
+    "minecraft:netherite_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:wooden_sword",
+    "minecraft:diamond_axe",
+    "minecraft:golden_axe",
+    "minecraft:netherite_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:wooden_axe",
+    "minecraft:mace",
+    "minecraft:trident",
+    "minecraft:copper_sword",
+    "minecraft:copper_axe"
+
+  ],
+  "weight": 30,
+  "max_level": 4,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 5
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 5
+  },
+  "anvil_cost": 1,
+  "slots": [],
+  "effects": {
+    "minecraft:armor_effectiveness": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": -0.15,
+            "per_level_above_first": -0.15
+          }
+        }
+      }
+    ]
+  }
+}

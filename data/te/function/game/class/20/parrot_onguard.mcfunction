@@ -1,0 +1,1 @@
+$execute as @e[tag=parrot,scores={pet_owner_uid=$(uid)}] unless score @s parrot_target_uid matches 1.. at @s run scoreboard players operation @s parrot_target_uid = @a[team=!$(team),distance=..7,sort=nearest,limit=1,gamemode=survival] uid

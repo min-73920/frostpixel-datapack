@@ -1,0 +1,170 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "ダイヤモンドのレシピ",
+    "color": "aqua",
+    "italic": false
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Diamond Sword",
+            "color": "white",
+            "italic": false
+          },
+          {
+            "text": "\n消費: ダイヤモンド 2個\n",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "作成する",
+            "color": "yellow",
+            "underlined": true,
+            "italic": false,
+            "click_event": {
+              "action": "run_command",
+              "command": "execute if score @s has_diamond matches 2.. run function te:settings/diamond/sword"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_helmet",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Diamond Helmet",
+            "color": "white",
+            "italic": false
+          },
+          {
+            "text": "\n消費: ダイヤモンド 5個\n",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "作成する",
+            "color": "yellow",
+            "underlined": true,
+            "italic": false,
+            "click_event": {
+              "action": "run_command",
+              "command": "execute if score @s has_diamond matches 5.. run function te:settings/diamond/helmet"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_chestplate",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Diamond Chestplate",
+            "color": "white",
+            "italic": false
+          },
+          {
+            "text": "\n消費: ダイヤモンド 8個\n",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "作成する",
+            "color": "yellow",
+            "underlined": true,
+            "italic": false,
+            "click_event": {
+              "action": "run_command",
+              "command": "execute if score @s has_diamond matches 8.. run function te:settings/diamond/chestplate"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_leggings",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Diamond Leggings",
+            "color": "white",
+            "italic": false
+          },
+          {
+            "text": "\n消費: ダイヤモンド 7個\n",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "作成する",
+            "color": "yellow",
+            "underlined": true,
+            "italic": false,
+            "click_event": {
+              "action": "run_command",
+              "command": "execute if score @s has_diamond matches 7.. run function te:settings/diamond/leggings"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_boots",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Diamond Boots",
+            "color": "white",
+            "italic": false
+          },
+          {
+            "text": "\n消費: ダイヤモンド 4個\n",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "作成する",
+            "color": "yellow",
+            "underlined": true,
+            "italic": false,
+            "click_event": {
+              "action": "run_command",
+              "command": "execute if score @s has_diamond matches 4.. run function te:settings/diamond/boots"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": "やめる"
+    }
+  ]
+}

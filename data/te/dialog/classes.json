@@ -1,0 +1,884 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Class Selector",
+    "italic": false
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:ink_sac",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Squid",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Control ",
+            "color": "gold",
+            "italic": false
+          },
+          {
+            "text": "Tank\n",
+            "color": "blue",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/squid"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:rotten_flesh",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Zombie",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Tank ",
+            "color": "blue",
+            "italic": false
+          },
+          {
+            "text": "Support\n",
+            "color": "light_purple",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/zombie"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Herobrine",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Damage ",
+            "color": "red",
+            "italic": false
+          },
+          {
+            "text": "Control\n",
+            "color": "gold",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/herobrine"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Hunter",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Ranged ",
+            "color": "dark_aqua",
+            "italic": false
+          },
+          {
+            "text": "Fighter\n",
+            "color": "dark_green",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/hunter"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_block",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Golem",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Tank ",
+            "color": "blue",
+            "italic": false
+          },
+          {
+            "text": "Control\n",
+            "color": "gold",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/golem"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:cobweb",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Spider",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Mobility ",
+            "color": "aqua",
+            "italic": false
+          },
+          {
+            "text": "Rusher\n",
+            "color": "dark_red",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/spider"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:cooked_beef",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Werewolf",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Mobility ",
+            "color": "aqua",
+            "italic": false
+          },
+          {
+            "text": "Tank\n",
+            "color": "blue",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/werewolf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:nether_brick",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Dreadlord",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Rusher ",
+            "color": "dark_red",
+            "italic": false
+          },
+          {
+            "text": "Damage\n",
+            "color": "red",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/dreadlord"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:dragon_egg",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Dragon",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Control ",
+            "color": "gold",
+            "italic": false
+          },
+          {
+            "text": "Ranged\n",
+            "color": "dark_aqua",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/dragon"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:ender_pearl",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Enderman",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Mobility ",
+            "color": "aqua",
+            "italic": false
+          },
+          {
+            "text": "Fighter\n",
+            "color": "dark_green",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/enderman"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:gunpowder",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Phoenix",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Support ",
+            "color": "light_purple",
+            "italic": false
+          },
+          {
+            "text": "Ranged\n",
+            "color": "dark_aqua",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/phoenix"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:milk_bucket",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Cow",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Support ",
+            "color": "light_purple",
+            "italic": false
+          },
+          {
+            "text": "Tank\n",
+            "color": "blue",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/cow"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:light_weighted_pressure_plate",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Angel",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Fighter ",
+            "color": "dark_green",
+            "italic": false
+          },
+          {
+            "text": "Support\n",
+            "color": "light_purple",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/angel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:blaze_powder",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Blaze",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Damage ",
+            "color": "dark_red",
+            "italic": false
+          },
+          {
+            "text": "Ranged\n",
+            "color": "dark_aqua",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/blaze"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:enchanting_table",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Shaman",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Control ",
+            "color": "gold",
+            "italic": false
+          },
+          {
+            "text": "Mobility\n",
+            "color": "aqua",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/shaman"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_shovel",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Moleman",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Mobility ",
+            "color": "aqua",
+            "italic": false
+          },
+          {
+            "text": "Damage\n",
+            "color": "red",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/moleman"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:firework_rocket",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Arcanist",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Damage ",
+            "color": "red",
+            "italic": false
+          },
+          {
+            "text": "Fighter\n",
+            "color": "dark_green",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/arcanist"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:arrow",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Renegade",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Mobility ",
+            "color": "aqua",
+            "italic": false
+          },
+          {
+            "text": "Ranged\n",
+            "color": "dark_aqua",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/renegade"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:black_stained_glass",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Assassin",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Fighter ",
+            "color": "dark_green",
+            "italic": false
+          },
+          {
+            "text": "Mobility\n",
+            "color": "aqua",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/assassin"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:stone_axe",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Pirate",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Fighter ",
+            "color": "dark_green",
+            "italic": false
+          },
+          {
+            "text": "Damage\n",
+            "color": "red",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/pirate"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:goat_horn",
+        "count": 1
+      },
+      "description": {
+        "contents": [
+          {
+            "text": "Goat",
+            "color": "green",
+            "italic": false
+          },
+          {
+            "text": "\nPlay styles: ",
+            "color": "gray",
+            "italic": false
+          },
+          {
+            "text": "Fighter ",
+            "color": "dark_green",
+            "italic": false
+          },
+          {
+            "text": "Damage\n",
+            "color": "red",
+            "italic": false
+          },
+          {
+            "text": "Click to view!",
+            "color": "yellow",
+            "italic": false,
+            "underlined": true,
+            "click_event": {
+              "action": "show_dialog",
+              "dialog": "te:class/goat"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "ランダムなクラスを選択",
+        "color": "light_purple",
+        "bold": true,
+        "underlined": false
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/function te:game/class/random"
+      }
+    }
+  ]
+}

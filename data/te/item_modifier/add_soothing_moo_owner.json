@@ -1,0 +1,8 @@
+{
+  "function": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:soothing_moo_owner": 1
+  },
+  "add": false,
+  "conditions": []
+}

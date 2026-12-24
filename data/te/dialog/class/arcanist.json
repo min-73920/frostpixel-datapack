@@ -1,0 +1,243 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "text": "Arcanist",
+    "color": "red",
+    "italic": false
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_leggings",
+        "count": 1,
+        "components": {
+          "minecraft:enchantments": {
+            "minecraft:protection": 3
+                  },
+          "minecraft:enchantment_glint_override": true
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:iron_boots",
+        "count": 1
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:diamond_sword",
+        "count": 1
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:bow",
+        "count": 1
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:arrow",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": {
+            "text": "Arrow ×128",
+            "color": "white",
+            "italic": false
+          }
+        }
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:potion",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": {
+            "text": "Instant Health (8❤) ×2",
+            "color": "#ff6f6f",
+            "italic": false
+          },
+          "minecraft:potion_contents": {
+            "custom_color": 16715535
+          },
+          "minecraft:pot_decorations": []
+        }
+      }
+    },
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:potion",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": {
+            "text": "Speed II (00:15) ×2",
+            "color": "blue",
+            "italic": false
+          },
+          "minecraft:potion_contents": {
+            "custom_color": 2150910,
+            "custom_effects": []
+          },
+          "minecraft:pot_decorations": []
+        }
+      }
+    },
+
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": "\n■ Skill: Arcane Beam\n",
+          "color": "red",
+          "italic": false
+        },
+        {
+          "text": "最大",
+          "color": "#ffffff"
+        },
+        {
+          "text": "34ブロック",
+          "color": "#ffd84d"
+        },
+        {
+          "text": "先まで貫通するビームを放つ。\n",
+          "color": "#ffffff"
+        },
+        {
+          "text": "命中した敵とその範囲内の敵に",
+          "color": "#ffffff"
+        },
+        {
+          "text": "2ダメージ。\n",
+          "color": "#ff6f6f"
+        },
+        {
+          "text": "スキルが命中した時、",
+          "color": "#ffffff"
+        },
+        {
+          "text": "Energy +34。\n",
+          "color": "#ffd84d"
+        },
+
+
+
+        {
+          "text": "\n■ Passive: Tempest\n",
+          "color": "red"
+        },
+        {
+          "text": "キル後:",
+          "color": "#ffffff"
+        },
+        {
+          "text": " 再生Ⅱ(5秒)",
+          "color": "#7dff7d"
+        },
+        {
+          "text": " + 移動速度Ⅲ(6秒)\n",
+          "color": "#6fdcff"
+        },
+        {
+          "text": "アシスト後:",
+          "color": "#ffffff"
+        },
+        {
+          "text": " 移動速度Ⅱ(3秒)",
+          "color": "#6fdcff"
+        },
+        {
+          "text": " + 回復1HP\n",
+          "color": "#7dff7d"
+        },
+
+        {
+          "text": "\n■ Passive2: Arcane Explosion\n",
+          "color": "red"
+        },
+        {
+          "text": "5回攻撃されると爆発。\n",
+          "color": "#ffffff"
+        },
+        {
+          "text": "5m以内の敵に",
+          "color": "#ffffff"
+        },
+        {
+          "text": "2ダメージ",
+          "color": "#ff6f6f"
+        },
+        {
+          "text": "を与え、",
+          "color": "#ffffff"
+        },
+        {
+          "text": "Energy +34。\n",
+          "color": "#ffd84d"
+        },
+        {
+          "text": "\n■ Gathering: Arcane Mining\n",
+          "color": "red"
+        },
+        {
+          "text": "鉱石採掘で",
+          "color": "#ffffff"
+        },
+        {
+          "text": "Energy +20。\n",
+          "color": "#ffd84d"
+        },
+        {
+          "text": "\nMelee EPH:34  Bow EPH:34",
+          "color": "gray"
+        }
+      ]
+    }
+  ],
+  "yes": {
+    "label": {
+      "text": "このクラスを選択",
+      "color": "green"
+    },
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "/function te:game/class/select {class:arcanist,id:17}"
+    }
+  },
+  "no": {
+    "label": {
+      "text": "戻る",
+      "color": "#ffffff"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "te:classes"
+    }
+  }
+}

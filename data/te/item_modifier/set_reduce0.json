@@ -1,0 +1,8 @@
+{
+  "function": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:reduce": 0
+  },
+  "add": false,
+  "conditions": []
+}

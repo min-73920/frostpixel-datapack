@@ -1,0 +1,1 @@
+execute if score @s passive2_count matches 1.. if score @s charge matches 100 run function te:game/class/10/passive2

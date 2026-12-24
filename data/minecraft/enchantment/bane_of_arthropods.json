@@ -1,0 +1,64 @@
+{
+  "description": {
+    "translate": "enchantment.minecraft.bane_of_arthropods"
+  },
+    "exclusive_set": [
+    "minecraft:sharpness",
+    "minecraft:smite"
+  ],
+  "supported_items": [
+    "minecraft:diamond_sword",
+    "minecraft:golden_sword",
+    "minecraft:netherite_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:wooden_sword",
+    "minecraft:diamond_axe",
+    "minecraft:golden_axe",
+    "minecraft:netherite_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:wooden_axe",
+    "minecraft:mace",
+    "minecraft:trident",
+    "minecraft:copper_sword",
+    "minecraft:copper_axe"
+  ],
+  "weight": 5,
+  "max_level": 5,
+  "min_cost": {
+    "base": 5,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 20,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 1,
+  "slots": ["mainhand"],
+  "effects": {
+    "minecraft:damage": [
+      {
+        "requirements": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "#minecraft:arthropod"
+            }
+          }
+        ],
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 2.5,
+            "per_level_above_first": 2.5
+          }
+        },
+        "enchanted": "attacker",
+        "affected": "victim"
+      }
+    ]
+  }
+}

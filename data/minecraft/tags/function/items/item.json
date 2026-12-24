@@ -1,0 +1,41 @@
+{
+    "replace": false,
+    "values": [
+        "minecraft:gray_stained_glass_pane",
+        "minecraft:nether_star",
+        "minecraft:barrier",
+        "minecraft:leather_helmet",
+        "minecraft:spectral_arrow",
+        "minecraft:potion",
+        "minecraft:cobweb",
+        "minecraft:blue_ice",
+        "minecraft:glistering_melon_slice",
+        "minecraft:wither_skeleton_skull",
+        "minecraft:carrot_on_a_stick",
+        "minecraft:trident",
+        "minecraft:shield",
+        "minecraft:snowball",
+        "minecraft:iron_sword",
+        "minecraft:glass_pane",
+        "minecraft:diamond_hoe",
+        "minecraft:golden_apple",
+        "minecraft:leather_chestplate",
+        "minecraft:leather_leggings",
+        "minecraft:leather_boots",
+        "minecraft:bow",
+        "minecraft:snow_block",
+        "minecraft:netherite_shovel",
+        "minecraft:golden_helmet",
+        "minecraft:iron_helmet",
+        "minecraft:lime_wool",
+        "minecraft:experience_bottle",
+        "minecraft:cow_spawn_egg",
+        "minecraft:glass",
+        "minecraft:water_bucket"
+
+
+
+
+
+    ]
+}

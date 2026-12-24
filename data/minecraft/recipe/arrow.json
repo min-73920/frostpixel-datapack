@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "#",
+        "/",
+        "F"
+    ],
+    "key": {
+        "#": "minecraft:flint",
+        "/": "minecraft:stick",
+        "F": "minecraft:feather"
+    },
+    "result": {
+        "id": "minecraft:arrow",
+        "count": 16
+    }
+}

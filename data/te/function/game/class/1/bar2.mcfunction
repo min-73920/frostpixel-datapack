@@ -1,0 +1,1 @@
+$title @s actionbar [{"text":"SQUID SPLASH","color":"aqua","bold":true,"italic":false},{"text":" ","color":"aqua"},$(skill_ct),{"text":" ","color":"aqua"},{"text":"REJUVENATE","color":"aqua"},{"text":" ","color":"aqua"},$(passive_ct),{"text":" ","color":"aqua"},$(compass)]

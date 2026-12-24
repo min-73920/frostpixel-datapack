@@ -1,0 +1,1 @@
+$title @s actionbar [{"text":"SKILL","color":"dark_purple","bold":true,"italic":false},{"text":" ","color":"aqua"},$(skill_ct),{"text":" ","color":"aqua"},{"text":"ENDER HEART","color":"dark_purple"},{"text":" ✔ ","color":"green",bold:false},{"text":"SOUL CHARGE ","color":"dark_purple"},$(passive2_ct),{"text":" ","color":"aqua"},$(compass)]

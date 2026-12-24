@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ddd",
+    "d d"
+  ],
+  "key": {
+    "d": "minecraft:diamond"
+  },
+  "result": {
+    "id": "minecraft:diamond_helmet",
+    "count": 1,
+    "components": {
+      "minecraft:unbreakable": {},
+      "minecraft:rarity": "epic"
+    }
+  }
+}

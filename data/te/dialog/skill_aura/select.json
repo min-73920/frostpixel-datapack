@@ -1,0 +1,153 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Skill Aura Selector", "italic": false },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": { "id": "minecraft:slime_ball", "count": 1 },
+      "description": {
+        "contents": [
+          { "text": "Aura 1 : Nature", "color": "green", "bold": true },
+          {
+            "text": "\n選択",
+            "color": "yellow",
+            "underlined": true,
+            "click_event": {
+              "action": "run_command",
+              "command": "scoreboard players set @s skill_aura 1"
+            }
+          }
+        ]
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": { "id": "minecraft:glowstone_dust", "count": 1 },
+      "description": {
+        "contents": [
+          { "text": "A", "color": "red", "bold": true },
+          { "text": "u", "color": "gold", "bold": true },
+          { "text": "r", "color": "yellow", "bold": true },
+          { "text": "a ", "color": "green", "bold": true },
+          { "text": "2", "color": "aqua", "bold": true },
+          { "text": " : ", "color": "blue", "bold": true },
+          { "text": "R", "color": "light_purple", "bold": true },
+          { "text": "a", "color": "red", "bold": true },
+          { "text": "i", "color": "gold", "bold": true },
+          { "text": "n", "color": "yellow", "bold": true },
+          { "text": "b", "color": "green", "bold": true },
+          { "text": "o", "color": "aqua", "bold": true },
+          { "text": "w", "color": "blue", "bold": true },
+          {
+            "text": "\n選択",
+            "color": "yellow",
+            "underlined": true,
+            "click_event": {
+              "action": "run_command",
+              "command": "scoreboard players set @s skill_aura 2"
+            }
+          }
+        ]
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": { "id": "minecraft:green_dye", "count": 1 },
+      "description": {
+        "contents": [
+          { "text": "Aura 3 : Scrape", "color": "dark_green", "bold": true },
+          {
+            "text": "\n選択",
+            "color": "yellow",
+            "underlined": true,
+            "click_event": {
+              "action": "run_command",
+              "command": "scoreboard players set @s skill_aura 3"
+            }
+          }
+        ]
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": { "id": "minecraft:snowball", "count": 1 },
+      "description": {
+        "contents": [
+          { "text": "Aura 4 : Frost", "color": "aqua", "bold": true },
+          {
+            "text": "\n選択",
+            "color": "yellow",
+            "underlined": true,
+            "click_event": {
+              "action": "run_command",
+              "command": "scoreboard players set @s skill_aura 4"
+            }
+          }
+        ]
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": { "id": "minecraft:soul_soil", "count": 1 },
+      "description": {
+        "contents": [
+          { "text": "Aura 5 : Soul Flame", "color": "dark_aqua", "bold": true },
+          {
+            "text": "\n選択",
+            "color": "yellow",
+            "underlined": true,
+            "click_event": {
+              "action": "run_command",
+              "command": "scoreboard players set @s skill_aura 5"
+            }
+          }
+        ]
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": { "id": "minecraft:blaze_powder", "count": 1 },
+      "description": {
+        "contents": [
+          { "text": "Aura 6 : Flame", "color": "red", "bold": true },
+          {
+            "text": "\n選択",
+            "color": "yellow",
+            "underlined": true,
+            "click_event": {
+              "action": "run_command",
+              "command": "scoreboard players set @s skill_aura 6"
+            }
+          }
+        ]
+      }
+    },
+
+    {
+      "type": "minecraft:item",
+      "item": { "id": "minecraft:copper_ingot", "count": 1 },
+      "description": {
+        "contents": [
+          { "text": "Aura 7 : Copper Flame", "color": "dark_green", "bold": true },
+          {
+            "text": "\n選択",
+            "color": "yellow",
+            "underlined": true,
+            "click_event": {
+              "action": "run_command",
+              "command": "scoreboard players set @s skill_aura 7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "actions": [
+    { "label": "閉じる" }
+  ]
+}

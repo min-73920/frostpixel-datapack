@@ -1,0 +1,1 @@
+$title @s actionbar [{"text":"SOUL EATER","color":"dark_red","bold":true,"italic":false},{"text":" ","color":"aqua"},$(passive_count),{"text":" ","color":"aqua"},{"text":"SOUL SIPHON","color":"dark_red"},{"text":" ","color":"aqua"},$(passive2_ct),{"text":" ","color":"aqua"},$(compass)]

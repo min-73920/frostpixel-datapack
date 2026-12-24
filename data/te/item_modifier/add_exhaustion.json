@@ -1,0 +1,13 @@
+{
+  "function": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:exhaustion": {
+      "type": "minecraft:score",
+      "target": "this",
+      "score": "add_food",
+      "scale": 1
+    }
+  },
+  "add": true,
+  "conditions": []
+}

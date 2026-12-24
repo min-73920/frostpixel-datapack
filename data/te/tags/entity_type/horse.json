@@ -1,0 +1,25 @@
+{
+  "values": [
+    "minecraft:horse",
+    "minecraft:skeleton_horse",
+    "minecraft:pig",
+    "minecraft:donkey",
+    "mule",
+    "llama",
+    "trader_llama",
+    "sniffer",
+    "turtle",
+    "panda",
+    "hoglin",
+    "polar_bear",
+    "zoglin",
+    "snow_golem",
+    "squid",
+    "glow_squid",
+    "axolotl",
+    "dolphin",
+    "wolf",
+    "mooshroom",
+    "fox"
+  ]
+}

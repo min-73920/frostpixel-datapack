@@ -1,0 +1,40 @@
+{
+  "description": "exhaustion",
+  "supported_items": [
+    "saddle"
+  ],
+  "weight": 1,
+  "max_level": 200,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "saddle"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:apply_exhaustion",
+          "amount": {
+            "type": "minecraft:linear",
+            "base": 0.2,
+            "per_level_above_first": 0.2
+          }
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "te:settings/food/remove"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "function": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:mol_dig": 1
+  },
+  "add": true,
+  "conditions": []
+}

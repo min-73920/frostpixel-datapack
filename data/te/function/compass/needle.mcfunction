@@ -1,0 +1,6 @@
+$execute if items entity @s hotbar.$(loop) compass run item replace entity @s hotbar.$(loop) with compass[lodestone_tracker={target:{dimension:"minecraft:overworld",pos:[I;$(x),$(y),$(z)]},tracked:false},minecraft:consumable={nutrition:0,can_always_eat:1b,consume_seconds:2147483647f,saturation:0,animation:"toot_horn"},custom_name={"italic":false,"text":"Compass"},enchantment_glint_override=false,lore=[  [    {"text":"右クリック","color":"yellow","bold":true,"italic":false},    {"text":"で","color":"gray","bold":false},    {"text":"追跡対象のチーム","color":"aqua","bold":true,"italic":false},    {"text":"を切り替える。","color":"gray","italic":false,"bold":false}  ],  [    {"text":"対象チーム内で","color":"gray","italic":false},    {"text":"最も近いプレイヤー","color":"aqua","bold":true,"bold":true},    {"text":"1人を追跡する。","color":"gray","italic":false,"bold":false}  ],  [    {"text":"ホットバー所持中、","color":"gray","italic":false},    {"text":"針","color":"gold","bold":true,"italic":false},    {"text":"が追跡対象の方向を指し続ける。","color":"gray","italic":false}  ]]] 1
+scoreboard players add #compass_needle temporary 1
+execute store result storage compass: compass.loop int 1 run scoreboard players get #compass_needle temporary
+execute if score #compass_needle temporary matches ..8 run function te:compass/needle with storage compass: compass
+
+

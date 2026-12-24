@@ -1,0 +1,8 @@
+{
+  "function": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:fire": 0
+  },
+  "add": false,
+  "conditions": []
+}

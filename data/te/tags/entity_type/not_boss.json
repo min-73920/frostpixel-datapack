@@ -1,0 +1,12 @@
+{
+  "values": [
+"minecraft:zombified_piglin",
+    "wither",
+    "ender_dragon",
+    "minecraft:elder_guardian",
+    "warden",
+        "piglin_brute",
+    "ravager",
+    "hoglin"
+    ]
+}

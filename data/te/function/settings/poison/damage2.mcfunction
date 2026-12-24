@@ -1,0 +1,1 @@
+scoreboard players add @s _damage 100

@@ -1,0 +1,8 @@
+{
+  "function": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:exhaustion": 0
+  },
+  "add": false,
+  "conditions": []
+}

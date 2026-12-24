@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " is",
+    "i s",
+    " is"
+  ],
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "s": "minecraft:string"
+  },
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:piercing_weapon": {
+        "min_reach": 2147483647,
+        "max_reach": 2147483647,
+        "dismounts": false
+      },
+      "minecraft:swing_animation": {
+        "type": "whack",
+        "duration": 5
+      },
+      "minecraft:enchantments": {
+        "levels": {
+          "lc": 1
+        }
+      },
+      "minecraft:attack_range": {
+        "min_reach": 0.0,
+        "max_reach": 0.0,
+        "min_creative_reach": 0.0,
+        "max_creative_reach": 0.0,
+        "hitbox_margin": 0.0
+      },
+      "minecraft:unbreakable": {}
+    }
+  }
+}
